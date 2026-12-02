@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: azure-batch
-  version: "15.1.0"
+  version: "16.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 2f684d176b457b7213535e145180a914ed6844b2d1066fcc22ac88c3ac9e3fa5
+  sha256: 7dccc5aa6869f10ca466c159afa2819d6bf6455d6614bd836e1974158caca2d1
 
 build:
   number: 0
